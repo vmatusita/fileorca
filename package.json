@@ -75,7 +75,7 @@
     "gifenc": "1.0.3",
     "jsqr": "1.4.0",
     "license-checker-rseidelsohn": "^5.0.1",
-    "node-html-parser": "^7.0.1",
+    "node-html-parser": "^9.0.7",
     "satori": "^0.63.2",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.61.0",
